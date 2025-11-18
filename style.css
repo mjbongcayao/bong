@@ -1,0 +1,315 @@
+@charset "utf-8";
+/* CSS Document - Men's Professional Style */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Verdana, Tahoma;
+    line-height: 1.8;
+    color: #26d0bf;
+    background-color: #000000;
+}
+
+/* Navigation */
+.navbar {
+    background-color: #d400f5;
+    padding: 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+}
+
+.logo {
+    font-family: Verdana, serif;
+    font-size: 1.5rem;
+    font-weight: bolder;
+    color: #a90000;
+    letter-spacing: 3px;
+    padding: 20px 0;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 50px;
+}
+
+.nav-link {
+    color: #0025f4;
+    text-decoration: none;
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
+    padding: 20px 0;
+    display: inline-block;
+}
+
+.nav-link:hover {
+    color: #000000;
+}
+
+/* Animated Top Banner */
+.top-banner {
+    background: none;
+    padding: 0;
+    text-align: center;
+}
+
+.banner-link {
+    display: block;
+    width: 100%;
+}
+
+.gif-ad-banner {
+    width: 300px;
+    height: 70px;
+    margin: 20px auto;
+    text-align: center;
+    display: block;
+    transition: transform 0.3s ease;
+    object-fit: cover;
+}
+
+.gif-banner {
+    width: 100%;
+    height: 100%;
+    border: none;
+    cursor: pointer;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.gif-banner:hover {
+    transform: scale(1.05);
+}
+
+/* Banner Section */
+.banner {
+    background: linear-gradient(135deg, #ec03f8 0%, #1a1a1a 90%);
+    color: #e8e6e3;
+    padding: 120px 20px;
+    text-align: center;
+    position: relative;
+    border-bottom: 2px solid #ee02ab;
+}
+
+.banner-content {
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+}
+
+.banner-title {
+    font-size: 3.5rem;
+    font-weight: 400;
+    margin-bottom: 20px;
+    color: #40be83;
+    letter-spacing: 2px;
+}
+
+.banner-subtitle {
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+    opacity: 0.9;
+    letter-spacing: 1px;
+}
+
+.cta-button {
+    background: #000000;
+    color: #f5f3f0;
+    border: 1px solid #4704b4;
+    padding: 15px 50px;
+    font-size: 1rem;
+    font-family: 'Georgia', serif;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+    background: #21067b;
+    border-color: #000000;
+}
+
+/* Hero Section */
+.hero-section {
+    position: relative;
+    width: 100%;
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.hero-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 1px solid #d4cfc7;
+}
+
+.hero-overlay {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.hero-text {
+    font-size: 1.2rem;
+    color: #efefef;
+    font-style: italic;
+    letter-spacing: 0.5px;
+}
+
+/* About Section */
+.about-section {
+    padding: 80px 20px;
+    background-color: #faf9f7;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.about-content {
+    text-align: center;
+}
+
+.about-content p {
+    font-size: 1.05rem;
+    color: #683070;
+    margin-bottom: 30px;
+    line-height: 1.9;
+}
+
+.view-space-button {
+    display: inline-block;
+    background: #1a1a1a;
+    color: #c504fa;
+    padding: 14px 45px;
+    text-decoration: none;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    margin: 20px 0 30px;
+}
+
+.view-space-button:hover {
+    background: #8107ad;
+    color: #ffffff;
+}
+
+/* Advertising Section */
+.advertising-section {
+    padding: 80px 20px;
+    background-color: #f5f3f0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #2c2c2c;
+    margin-bottom: 60px;
+    font-weight: 400;
+    letter-spacing: 2px;
+}
+
+.ad-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.ad-card {
+    background: #faf9f7;
+    border: 1px solid #a878bd;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.ad-card:hover {
+    border-color: #bc01e2;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.ad-image-container {
+    width: 100%;
+    padding: 30px;
+    text-align: center;
+    background-color: #f5f3f0;
+}
+
+.ad-image-container img {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #d4cfc7;
+}
+
+.ad-content {
+    padding: 30px;
+}
+
+.ad-content p {
+    color: #7f4097;
+    font-size: 0.98rem;
+    line-height: 1.8;
+}
+
+/* Footer */
+.footer {
+    background: #1a1a1a;
+    color: #e8e6e3;
+    text-align: center;
+    padding: 40px 20px;
+    border-top: 1px solid #842a9a;
+}
+
+.footer p {
+    margin: 8px 0;
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .nav-container {
+        flex-direction: column;
+        padding: 15px 20px;
+    }
+    
+    .nav-menu {
+        gap: 25px;
+        margin-top: 15px;
+    }
+    
+    .banner-title {
+        font-size: 2.5rem;
+    }
+    
+    .banner-subtitle {
+        font-size: 1.1rem;
+    }
+    
+    .ad-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+}
